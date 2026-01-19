@@ -1,0 +1,79 @@
+.notification-bell-container {
+  position: relative;
+  display: inline-block;
+}
+
+.notification-bell {
+  position: relative;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 50%;
+  transition: background-color 0.2s ease;
+  color: #ffd;
+  font-size: 1.2rem;
+}
+
+.notification-bell.disabled {
+  opacity: 0.7;
+  cursor: default;
+}
+
+.notification-bell:hover {
+  background-color: rgba(102, 126, 234, 0.1);
+}
+
+.notification-badge {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background-color: #e74c3c;
+  color: white;
+  border-radius: 50%;
+  padding: 2px 6px;
+  font-size: 0.7rem;
+  font-weight: bold;
+  min-width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+.notification-dropdown { position: absolute; top: 100%; right: 0; width: 400px; max-height: 600px; background: white; border-radius: 12px; box-shadow: 0 10px 40px rgba(0,0,0,0.15); border: 1px solid #e1e8ed; z-index: 1000; overflow: hidden; animation: slideDown 0.3s ease; }
+@keyframes slideDown { from { opacity: 0; transform: translateY(-10px); } to { opacity: 1; transform: translateY(0); } }
+.dropdown-header { display: flex; justify-content: space-between; align-items: center; padding: 20px 20px 15px; border-bottom: 1px solid #e1e8ed; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; }
+.dropdown-header h3 { margin: 0; font-size: 1.1rem; font-weight: 600; }
+.mark-all-read-btn { background: rgba(255,255,255,0.2); border: 1px solid rgba(255,255,255,0.3); color: white; padding: 6px 12px; border-radius: 20px; font-size: 0.8rem; cursor: pointer; transition: all 0.2s ease; }
+.mark-all-read-btn:hover { background: rgba(255,255,255,0.3); transform: translateY(-1px); }
+.dropdown-tabs { display: flex; background: #f8f9fa; border-bottom: 1px solid #e1e8ed; }
+.tab { flex: 1; padding: 12px 16px; background: none; border: none; cursor: pointer; font-size: 0.9rem; color: #6c757d; transition: all 0.2s ease; border-bottom: 2px solid transparent; }
+.tab:hover { background: #e9ecef; color: #495057; }
+.tab.active { color: #667eea; border-bottom-color: #667eea; background: white; }
+.dropdown-content { max-height: 400px; overflow-y: auto; padding: 0; }
+.notification-item { padding: 16px 20px; border-bottom: 1px solid #f1f3f4; cursor: pointer; transition: background-color 0.2s ease; }
+.notification-item:hover { background-color: #f8f9fa; }
+.notification-item.unread { background-color: #f0f8ff; border-left: 3px solid #667eea; }
+.notification-item.unread:hover { background-color: #e6f3ff; }
+.issue-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 8px; }
+.issue-title { font-weight: 600; color: #212529; font-size: 0.95rem; flex: 1; margin-right: 10px; }
+.issue-time { font-size: 0.8rem; color: #6c757d; white-space: nowrap; }
+.issue-content { color: #495057; }
+.issue-description { font-size: 0.85rem; line-height: 1.4; margin-bottom: 8px; color: #6c757d; }
+.issue-reporter { font-size: 0.8rem; color: #6c757d; margin-bottom: 8px; }
+.issue-image { margin-top: 8px; }
+.thumbnail { width: 60px; height: 60px; object-fit: cover; border-radius: 8px; border: 1px solid #e1e8ed; cursor: pointer; transition: transform 0.2s ease; }
+.thumbnail:hover { transform: scale(1.05); }
+.no-notifications { text-align: center; padding: 40px 20px; color: #6c757d; }
+.no-notifications i { font-size: 2rem; margin-bottom: 16px; color: #adb5bd; }
+.no-notifications p { margin: 0; font-size: 0.9rem; }
+.dropdown-content::-webkit-scrollbar { width: 6px; }
+.dropdown-content::-webkit-scrollbar-track { background: #f1f1f1; }
+.dropdown-content::-webkit-scrollbar-thumb { background: #c1c1c1; border-radius: 3px; }
+.dropdown-content::-webkit-scrollbar-thumb:hover { background: #a8a8a8; }
